@@ -1,5 +1,7 @@
 # Homebridge LEDVANCE Native
 
+[![certified-by-homebridge](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/homebridge/plugins/latest/assets/badges/homebridge-ledvance-native.json&style=flat&logo=homebridge&logoColor=white&label=)](https://github.com/homebridge/plugins/wiki/Certified-by-Homebridge)
+
 Homebridge plugin for devices paired with the **LEDVANCE SMART+ WiFi** app, or the **Sylvania** app using its separate US login. Uses your existing app email and password.
 
 ## Devices and HomeKit controls
